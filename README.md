@@ -188,17 +188,7 @@ scikit-learn       # MLP neural network
 requests           # HTTP API clients
 ```
 
----
 
-## 🗺️ Roadmap
-
-- [ ] Portfolio tracker with multi-asset comparison
-- [ ] Backtesting module (model accuracy on historical forecasts)
-- [ ] Telegram / Slack alert integrations
-- [ ] WebSocket streaming for tick-level data
-- [ ] Crypto news sentiment NLP feed
-
----
 
 ## 📄 License
 
